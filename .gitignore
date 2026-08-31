@@ -1,0 +1,55 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+downloads/
+.eggs/
+
+# C++
+*.o
+*.a
+*.so
+*.exe
+*.out
+*.app
+*.dSYM/
+
+# YOLO models (large files)
+*.pt
+*.onnx
+*.weights
+*.engine
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Gazebo
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
